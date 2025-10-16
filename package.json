@@ -1,0 +1,33 @@
+{
+  "name": "@willtest/ibasedos",
+  "version": "1.0.0",
+  "description": "My new Nuxt module cambio base",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/willvrd/ibasedos.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "index.ts",
+  "files": [
+    "index.ts",
+    "runtime/",
+    "config/",
+    "i18n/"
+  ],
+  "keywords": [
+    "nuxt",
+    "module",
+    "ibase"
+  ],
+  "author": "William Verde",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "release": "git push && git push --tags && npm publish"
+  }
+}
